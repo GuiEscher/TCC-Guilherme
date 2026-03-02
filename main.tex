@@ -1,0 +1,45 @@
+\documentclass[
+  12pt,
+  openright,
+  twoside,
+  a4paper,
+  english,
+  brazil
+]{abntex2}
+
+\input{src/preamble}
+
+% Metadados do trabalho
+\titulo{Titulo Provisorio do TCC}
+\autor{Seu Nome Completo}
+\local{Sua Cidade}
+\data{2026}
+\orientador{Prof. Nome do Orientador}
+\instituicao{%
+  Universidade Exemplo
+  \par
+  Curso de Exemplo
+}
+\tipotrabalho{Trabalho de Conclusao de Curso}
+\preambulo{Texto do preambulo: objetivo do TCC e contexto academico.}
+
+\begin{document}
+
+\imprimircapa
+\imprimirfolhaderosto*
+
+\pdfbookmark[0]{\contentsname}{toc}
+\tableofcontents*
+\cleardoublepage
+
+\textual
+\input{src/chapters/01-introducao}
+\input{src/chapters/02-fundamentacao}
+\input{src/chapters/03-metodologia}
+\input{src/chapters/04-resultados}
+\input{src/chapters/05-conclusao}
+
+\postextual
+\bibliography{src/references/referencias}
+
+\end{document}

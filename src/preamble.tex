@@ -1,0 +1,38 @@
+% !TeX root = ../main.tex
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{indentfirst}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage[brazilian,hyperpageref]{backref}
+\usepackage[alf]{abntex2cite}
+\usepackage{hyperref}
+
+\graphicspath{{src/assets/}}
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0.2cm}
+
+\hypersetup{
+  pdftitle={\@title},
+  pdfauthor={\@author},
+  pdfsubject={TCC},
+  pdfcreator={LaTeX com abnTeX2},
+  colorlinks=true,
+  linkcolor=black,
+  citecolor=black,
+  urlcolor=blue
+}
+
+\renewcommand{\backrefpagesname}{Citado na(s) pagina(s):~}
+\renewcommand{\backref}{ }
+\renewcommand*{\backrefalt}[4]{%
+  \ifcase #1 %
+    Nenhuma citacao no texto.%
+  \or
+    Citado na pagina #2.%
+  \else
+    Citado #1 vezes nas paginas #2.%
+  \fi%
+}
